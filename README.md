@@ -114,7 +114,7 @@ iot-cricket-analytics/
 
 ```bash
 # Clone the repository
-git clone https://github.com/vemana4/iot-cricket-analytics.git
+git clone https://github.com/nagnishal/iot-cricket-analytics.git
 cd iot-cricket-analytics
 
 # Install dependencies
@@ -154,6 +154,16 @@ pnpm --filter quantum-pitch dev
 
 ---
 
+## 🤝 Contributors
+
+This project was co-developed by:
+- **Nagnishal** ([@nagnishal](https://github.com/nagnishal))
+- **Vemana Hemanth Babu** ([@vemana4](https://github.com/vemana4))
+
+Original repository: [vemana4/iot-cricket-analytics](https://github.com/vemana4/iot-cricket-analytics)
+
+---
+
 ## 📝 License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
@@ -161,5 +171,5 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 ---
 
 <p align="center">
-  Built with ❤️ by <a href="https://github.com/vemana4">Vemana Hemanth Babu</a>
+  Built with ❤️ by <a href="https://github.com/nagnishal">Nagnishal</a> and <a href="https://github.com/vemana4">Vemana Hemanth Babu</a>
 </p>
